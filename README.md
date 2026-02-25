@@ -64,6 +64,28 @@ This project is built with:
 
 Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
 
+### Deploy to GitHub Pages
+
+The project is already configured to publish to GitHub Pages under the repository
+name `Neo1`. Use the following commands once you’ve pushed your code to GitHub:
+
+```sh
+npm install          # ensure deps are up to date
+npm run predeploy     # builds the app and copies index.html → 404.html
+npm run deploy        # pushes `dist/` to the `gh-pages` branch
+```
+
+After the first deployment, future updates are as simple as:
+
+```sh
+npm run deploy
+```
+
+> The `homepage` field in `package.json` is set to
+> `https://salasemfuturo13-pixel.github.io/Neo1/` so the site will load assets
+> from the correct sub‑path.
+
+
 ## Can I connect a custom domain to my Lovable project?
 
 Yes, you can!
